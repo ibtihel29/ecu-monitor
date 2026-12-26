@@ -1,0 +1,17 @@
+# Zephyr / CMake
+build/
+twister-out*/
+
+# Node
+node_modules/
+*.jsonl
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
